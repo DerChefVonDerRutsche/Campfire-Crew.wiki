@@ -1,6 +1,30 @@
-# this is a dummy headline 
-## this too 
-# **Our team canvas**
-[Team Canvas 1.0.pdf](https://github.com/user-attachments/files/19674532/Team.Canvas.1.0.pdf)
+# 🚀 WELCOME TO THE PROJECT WIKI!
 
-### langsam verstehe ich wie das hier funktioniert
+# 📍 1. KICKOFF & TEAM SETUP
+- Team Introduction  
+- Project Scope  
+- Vision & Mission  
+
+# 🔍 2. RESEARCH & INSIGHTS
+- Problem Statement  
+- Root Cause Analysis  
+- Stakeholder Interviews  
+- Summary of Findings  
+
+# 💡 3. IDEATION & STRATEGY
+- Value Proposition  
+- Opportunity Mapping  
+- Idea Generation  
+- Key Insights & Learnings  
+
+# 🛠️ 4. DESIGN & DEVELOPMENT
+- Solution Overview  
+- Business Model  
+- Prototyping  
+- Testing & Feedback  
+
+# 🚀 5. LAUNCH & BEYOND
+- Implementation Plan  
+- Final Prototype  
+- Evaluation & Impact  
+- Presentation Materials  
