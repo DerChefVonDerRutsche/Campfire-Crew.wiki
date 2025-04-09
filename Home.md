@@ -1,1 +1,3 @@
-Welcome to the Campfire-Crew wiki!
+### Welcome to the Campfire-Crew wiki!
+
+To the right you'll find our sidebar with all interesting wiki leaks...
