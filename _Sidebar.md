@@ -1,7 +1,9 @@
-# 🚀 WELCOME TO THE PROJECT WIKI!
+# 🚀 WELCOME TO THE CAMPFIRE CREW!
 
 # 📍 1. KICKOFF & TEAM SETUP
 - Team Introduction  
+[Team Canvas 1.0.pdf](https://github.com/user-attachments/files/19674611/Team.Canvas.1.0.pdf)
+
 - Project Scope  
 - Vision & Mission  
 
