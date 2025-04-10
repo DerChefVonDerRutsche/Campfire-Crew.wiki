@@ -10,7 +10,11 @@
 # 🔍 2. RESEARCH & INSIGHTS
 - Problem Statement  
 - Root Cause Analysis  
-- Stakeholder Interviews  
+- 
+[Interview für Campingplatznutzer.pdf](https://github.com/user-attachments/files/19682099/Interview.fur.Campingplatznutzer.pdf)
+[Interview für Campingpltzbetreiber.pdf](https://github.com/user-attachments/files/19682101/Interview.fur.Campingpltzbetreiber.pdf)
+Stakeholder Inte
+
 - Summary of Findings  
 
 # 💡 3. IDEATION & STRATEGY
