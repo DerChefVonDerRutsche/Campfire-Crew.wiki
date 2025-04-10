@@ -2,6 +2,7 @@
 
 # 📍 1. KICKOFF & TEAM SETUP
 - Team Introduction  
+
 [PräsentationGroupMembers.pptx](https://github.com/user-attachments/files/19682116/PrasentationGroupMembers.pptx)
 
 [Team Canvas 1.0.pdf](https://github.com/user-attachments/files/19674611/Team.Canvas.1.0.pdf)
@@ -13,7 +14,9 @@
 - Problem Statement  
 - Root Cause Analysis  
 - Stakeholder Interviews
+
 [Interview für Campingplatznutzer.pdf](https://github.com/user-attachments/files/19682099/Interview.fur.Campingplatznutzer.pdf)
+
 [Interview für Campingpltzbetreiber.pdf](https://github.com/user-attachments/files/19682101/Interview.fur.Campingpltzbetreiber.pdf)
 
 - Summary of Findings  
