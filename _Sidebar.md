@@ -17,7 +17,7 @@
 
 [Interview für Campingplatznutzer.pdf](https://github.com/user-attachments/files/19682099/Interview.fur.Campingplatznutzer.pdf)
 
-[Interview für Campingpltzbetreiber.pdf](https://github.com/user-attachments/files/19682101/Interview.fur.Campingpltzbetreiber.pdf)
+[Interview für Campingplatzbetreiber.pdf](https://github.com/user-attachments/files/19682135/Interview.fur.Campingplatzbetreiber.pdf)
 
 - Summary of Findings  
 
